@@ -64,7 +64,7 @@ The exchanges that follow show that posing can be a liberating and restorative e
 - [**"Art in the City"**](https://www.tournai.be/arts-dans-la-ville-2025) (2025) in Tournai.  
 - [**"Octobre Rose"**](https://brunehaut.be/agenda/exposition-octobre-rose/) (2024) in Brunehaut.  
 - [**"Repaire des Loups"**](https://www.sudinfo.be/id838309/article/2024-05-20/trois-artistes-plasticiens-du-collectif-louvierois-le-repaire-du-loup-exposent) (2024) at Rockerill in Charleroi.  
-- **"From Nature to Nude"** (2023) at La Roulotte in Pommeroeul.  
+- [**"From Nature to Nude"**](https://www.lavenir.net/regions/wallonie-picarde/2022/08/26/de-la-nature-au-nu-MUM54ZITDVCVLARKXSOR5XZXXQ/) (2022) at La Roulotte in Pommeroeul.  
 
 ---
 
@@ -148,7 +148,7 @@ Les échanges qui suivent les séances montrent que poser peut être une expéri
 - [**"L'art dans la ville"**](https://www.tournai.be/arts-dans-la-ville-2025) (2025) à Tournai.  
 - [**"Octobre Rose"**](https://brunehaut.be/agenda/exposition-octobre-rose/) (2024) à Brunehaut.  
 - [**"Repaire des Loups"**](https://www.sudinfo.be/id838309/article/2024-05-20/trois-artistes-plasticiens-du-collectif-louvierois-le-repaire-du-loup-exposent) (2024) au Rockerill à Charleroi.  
-- **"De la nature au nu"** (2023) à la Roulotte à Pommeroeul.  
+- [**"De la nature au nu"**](https://www.lavenir.net/regions/wallonie-picarde/2022/08/26/de-la-nature-au-nu-MUM54ZITDVCVLARKXSOR5XZXXQ/) (2022) à la Roulotte à Pommeroeul.  
 
 ---
 
