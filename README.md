@@ -20,11 +20,11 @@ Instead of accepting this logic, OpenRed proposes an **organic, distributed ecos
 - **Personal intelligence**: each fort hosts an **O‑RedMind**, an intimate AI that learns only for its owner.
 
 ### Associated Technical Projects
-- **ORCP**: a cryptographic protocol based on graph morphology.  
+- **ORCP** (**O**pen**R**ed **C**ryptographic **P**attern): a cryptographic protocol based on graph morphology.  
   DOI: [10.5281/zenodo.17666152](https://doi.org/10.5281/zenodo.17666152)  
-- **NORMiL**: a neuro-symbolic language for personal AI, ensuring auditability and plasticity.  
+- **NORMiL** (**N**euro **O**-**R**ed**Mi**nd **L**anguage): a neuro-symbolic language for personal AI, ensuring auditability and plasticity.  
   DOI: [10.5281/zenodo.17671196](https://doi.org/10.5281/zenodo.17671196)  
-- **ORMPL**: an organic grammar for flows and interactions (in progress).  
+- **ORMPL** (**O**pen**R**ed **M**ycelian **P**rotocol **L**anguage): an organic grammar for flows and interactions (in progress).  
 
 All deposits are archived on **Zenodo**, **Software Heritage**, and **OpenAIRE**.
 
@@ -104,11 +104,11 @@ Plutôt que de subir cette logique, OpenRed propose un **écosystème organique 
 - **Une intelligence personnelle** : chaque fort abrite un **O‑RedMind**, une IA intime qui apprend uniquement pour son propriétaire.
 
 ### Projets techniques associés
-- **ORCP** : protocole cryptographique basé sur la morphologie des graphes.  
+- **ORCP** (**O**pen**R**ed **C**ryptographic **P**attern): protocole cryptographique basé sur la morphologie des graphes.  
   DOI : [10.5281/zenodo.17666152](https://doi.org/10.5281/zenodo.17666152)  
-- **NORMiL** : langage neuro-symbolique pour IA personnelle, garantissant auditabilité et plasticité.  
+- **NORMiL** (**N**euro **O**-**R**ed**Mi**nd **L**anguage): langage neuro-symbolique pour IA personnelle, garantissant auditabilité et plasticité.  
   DOI : [10.5281/zenodo.17671196](https://doi.org/10.5281/zenodo.17671196)  
-- **ORMPL** : grammaire organique des flux et interactions (en cours de création).  
+- **ORMPL** (**O**pen**R**ed **M**ycelian **P**rotocol **L**anguage): grammaire organique des flux et interactions (en cours de création).  
 
 Dépôts archivés sur **Zenodo**, **Software Heritage** et **OpenAIRE**.
 
