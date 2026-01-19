@@ -4,11 +4,15 @@
 
 ---
 
-## 🌌 General Vision I work at the crossroads of **art**, **philosophy**, and **technical research**. My practice explores how images, symbols, and digital systems shape our ways of seeing, knowing, and relating to one another. My work unfolds along three complementary axes: 1. **Conceptual and mathematical research** — notably through *OMNIOPSIS*, a framework defining the total space of all finite visual representations. 2. **Artistic creation and exploration of the body** — through drawing, painting, video, and collective projects. 3. **Social, pedagogical, and union engagement** — in special education, inclusive workshops, and struggles for social rights.
+## 🌌 General Vision
+
+I work at the crossroads of **art**, **philosophy**, and **technical research**. My practice explores how images, symbols, and digital systems shape our ways of seeing, knowing, and relating to one another. My work unfolds along three complementary axes: 1. **Conceptual and mathematical research** — notably through *OMNIOPSIS*, a framework defining the total space of all finite visual representations. 2. **Artistic creation and exploration of the body** — through drawing, painting, video, and collective projects. 3. **Social, pedagogical, and union engagement** — in special education, inclusive workshops, and struggles for social rights.
 
 ---
 
-## 🌌 OMNIOPSIS — Current Research I am developing **OMNIOPSIS**, a mathematical and conceptual framework that defines the total space of all finite visual representations. OMNIOPSIS brings together: - mathematics (enumeration, bijection, complexity) - aesthetics (possible forms, latent images) - philosophy of representation (perception, symbols, knowledge) This project forms the core of my current research, at the intersection of art, theory, and computing.
+## 🌌 OMNIOPSIS
+
+Current Research I am developing **OMNIOPSIS**, a mathematical and conceptual framework that defines the total space of all finite visual representations. OMNIOPSIS brings together: - mathematics (enumeration, bijection, complexity) - aesthetics (possible forms, latent images) - philosophy of representation (perception, symbols, knowledge) This project forms the core of my current research, at the intersection of art, theory, and computing.
 
 ---
 
@@ -95,11 +99,15 @@ This choice reflects my commitment against all forms of inequality and exploitat
 
 ---
 
-## 🌌 Vision générale Je travaille à la croisée de **l’art**, de **la philosophie**, et de **la recherche technique**. Mon travail explore la manière dont les images, les symboles et les systèmes numériques façonnent nos façons de voir, de connaître et de nous relier. Ma pratique se déploie autour de trois axes complémentaires : 1. **Recherche conceptuelle et mathématique** — notamment avec *OMNIOPSIS*, un cadre définissant l’espace total de toutes les représentations visuelles finies. 2. **Création artistique et exploration du corps** — via le dessin, la peinture, la vidéo et des projets collectifs. 3. **Engagement social, pédagogique et syndical** — dans l’éducation spécialisée, les ateliers inclusifs et les luttes pour les droits sociaux.
+## 🌌 Vision générale
+
+Je travaille à la croisée de **l’art**, de **la philosophie**, et de **la recherche technique**. Mon travail explore la manière dont les images, les symboles et les systèmes numériques façonnent nos façons de voir, de connaître et de nous relier. Ma pratique se déploie autour de trois axes complémentaires : 1. **Recherche conceptuelle et mathématique** — notamment avec *OMNIOPSIS*, un cadre définissant l’espace total de toutes les représentations visuelles finies. 2. **Création artistique et exploration du corps** — via le dessin, la peinture, la vidéo et des projets collectifs. 3. **Engagement social, pédagogique et syndical** — dans l’éducation spécialisée, les ateliers inclusifs et les luttes pour les droits sociaux.
 
 ---
 
-## 🌌 OMNIOPSIS — Recherche actuelle Je développe **OMNIOPSIS**, un cadre mathématique et conceptuel qui définit l’espace total de toutes les représentations visuelles finies. OMNIOPSIS relie : - mathématiques (énumération, bijection, complexité) - esthétique (formes possibles, images latentes) - philosophie de la représentation (perception, symboles, connaissance) Ce projet constitue le cœur de ma recherche actuelle, à la frontière entre art, théorie et informatique.
+## 🌌 OMNIOPSIS
+
+Recherche actuelle Je développe **OMNIOPSIS**, un cadre mathématique et conceptuel qui définit l’espace total de toutes les représentations visuelles finies. OMNIOPSIS relie : - mathématiques (énumération, bijection, complexité) - esthétique (formes possibles, images latentes) - philosophie de la représentation (perception, symboles, connaissance) Ce projet constitue le cœur de ma recherche actuelle, à la frontière entre art, théorie et informatique.
 
 ---
 
