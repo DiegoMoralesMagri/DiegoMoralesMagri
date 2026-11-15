@@ -54,6 +54,8 @@ My artistic work lies at the intersection of creation, pedagogy, and social enga
 Through workshops, exhibitions, and collective projects, I explore the representation of the body and how images shape our imaginaries.  
 I aim to propose alternatives to normative models spread by social media, highlighting the diversity of bodies, genders, and personal stories.
 
+> **🚀 Currently working on:** **[entropic.pm](https://entropic.pm)**, an artistic and conceptual web project exploring the limits of absurdity through parody AIs. Come check it out!
+
 ### 🏛️ Atelier Nomade and Life Drawing Practice
 With the **ASBL Atelier Nomade**, which I co-founded, I organize life drawing workshops where each participant freely explores their technique and intentions.  
 These workshops are designed as safe and inclusive spaces: people who have never posed before often discover a new way of being seen and perceived.  
@@ -148,6 +150,8 @@ Dépôts archivés sur **Zenodo**, **Software Heritage** et **OpenAIRE**.
 Mon travail artistique se situe à l’intersection de la création, de la pédagogie et de l’engagement social.  
 À travers des ateliers, des expositions et des projets collectifs, j’explore la représentation du corps et la manière dont les images façonnent nos imaginaires.  
 Je cherche à proposer des alternatives aux modèles normatifs diffusés par les réseaux sociaux, en valorisant la diversité des corps, des genres et des histoires individuelles.
+
+> **🚀 En ce moment :** Je développe **[entropic.pm](https://entropic.pm)**, un projet web artistique et conceptuel qui explore les limites de l'absurde à travers des intelligences artificielles parodiques. Venez y jeter un œil !
 
 ### 🏛️ Atelier Nomade et pratique des ateliers sur modèle vivant
 Avec l’**ASBL Atelier Nomade**, que j’ai cofondée, j’organise des ateliers sur modèle vivant où chaque participant·e travaille librement sa technique et ses intentions.  
